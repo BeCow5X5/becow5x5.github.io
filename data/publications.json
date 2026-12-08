@@ -3,6 +3,15 @@
   "me": "Sungjae Choi",
   "publications": [
     {
+      "title": "Position Matters in the Overlap: Analyzing Chunk Alignment for Long RGB Sequences",
+      "authors": ["Hanna Bae", "Sojeong Song", "Gyojin Han", "Sungjae Choi*", "Junmo Kim"],
+      "venue": "Arxiv 2026",
+      "image": "img/bird.jpg",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2612.10353" }
+      ]
+    },
+    {
       "title": "VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges",
       "authors": ["Sungjae Choi*", "Hanna Bae*", "Sunghyun Baek", "Junmo Kim"],
       "venue": "ACCV 2026",
