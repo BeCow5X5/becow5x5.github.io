@@ -45,6 +45,9 @@ p { margin: 0 0 12px; }
 
 .news p { display: grid; grid-template-columns: 84px 1fr; gap: 12px; margin: 0 0 8px; }
 .news .d { color: var(--muted); font-size: .92rem; padding-top: 1px; }
+.news details.more { margin-top: 6px; }
+.news details.more summary { cursor: pointer; color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
+.news details.more summary:hover { color: var(--ink); }
 
 .pub { display: flex; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .pub:last-child { border-bottom: 0; }
