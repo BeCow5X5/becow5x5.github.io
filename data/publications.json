@@ -6,7 +6,7 @@
       "title": "Position Matters in the Overlap: Analyzing Chunk Alignment for Long RGB Sequences",
       "authors": ["Hanna Bae", "Sojeong Song", "Gyojin Han", "Sungjae Choi*", "Junmo Kim"],
       "venue": "Arxiv 2026",
-      "image": "img/bird.jpg",
+      "image": "img/bird.png",
       "links": [
         { "label": "Paper", "url": "https://arxiv.org/abs/2612.10353" }
       ]
